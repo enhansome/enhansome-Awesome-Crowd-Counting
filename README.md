@@ -100,7 +100,7 @@ Note that all unpublished arXiv papers are not included in [the leaderboard of p
 <details>
 <summary>Earlier ArXiv Papers</summary>
 
-* Learning Independent Instance Maps for Crowd Localization \[[paper](https://arxiv.org/abs/2012.04164)] \[[code](https://github.com/taohan10200/IIM) ⭐ 183 | 🐛 30 | 🌐 Python | 📅 2024-11-20]![GitHub stars](http://img.shields.io/github/stars/taohan10200/IIM.svg?logo=github\&label=Stars)
+* Learning Independent Instance Maps for Crowd Localization \[[paper](https://arxiv.org/abs/2012.04164)] \[[code](https://github.com/taohan10200/IIM) ⭐ 184 | 🐛 30 | 🌐 Python | 📅 2024-11-20]![GitHub stars](http://img.shields.io/github/stars/taohan10200/IIM.svg?logo=github\&label=Stars)
 * W-Net: Reinforced U-Net for Density Map Estimation \[[paper](https://arxiv.org/abs/1903.11249)]\[[code](https://github.com/ZhengPeng7/W-Net-Keras) ⭐ 22 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2019-06-29]![GitHub stars](http://img.shields.io/github/stars/ZhengPeng7/W-Net-Keras.svg?logo=github\&label=Stars)
 * S2FPR: Crowd Counting via Self-Supervised Coarse to Fine Feature Pyramid Ranking \[[paper](https://arxiv.org/abs/2201.04819)]\[[code](https://github.com/bridgeqiqi/S2FPR) ⭐ 20 | 🐛 3 | 🌐 Python | 📅 2023-03-13]![GitHub stars](http://img.shields.io/github/stars/bridgeqiqi/S2FPR.svg?logo=github\&label=Stars)
 * Ambient Sound Helps: Audiovisual Crowd Counting in Extreme Conditions \[[paper](https://arxiv.org/abs/2005.07097)]\[[code](https://github.com/qingzwang/AudioVisualCrowdCounting) ⭐ 18 | 🐛 1 | 🌐 Python | 📅 2022-05-13]![GitHub stars](http://img.shields.io/github/stars/qingzwang/AudioVisualCrowdCounting.svg?logo=github\&label=Stars)
@@ -320,7 +320,7 @@ Note that all unpublished arXiv papers are not included in [the leaderboard of p
 
 ### Conference
 
-* <a name="P2PNet"></a>**\[P2PNet]** Rethinking Counting and Localization in Crowds:A Purely Point-Based Framework (**ICCV(Oral)**) \[[paper](https://arxiv.org/abs/2107.12746)]\[[code](https://github.com/TencentYoutuResearch/CrowdCounting-P2PNet) ⭐ 564 | 🐛 74 | 🌐 Python | 📅 2024-05-29]![GitHub stars](http://img.shields.io/github/stars/TencentYoutuResearch/CrowdCounting-P2PNet.svg?logo=github\&label=Stars)
+* <a name="P2PNet"></a>**\[P2PNet]** Rethinking Counting and Localization in Crowds:A Purely Point-Based Framework (**ICCV(Oral)**) \[[paper](https://arxiv.org/abs/2107.12746)]\[[code](https://github.com/TencentYoutuResearch/CrowdCounting-P2PNet) ⭐ 565 | 🐛 74 | 🌐 Python | 📅 2024-05-29]![GitHub stars](http://img.shields.io/github/stars/TencentYoutuResearch/CrowdCounting-P2PNet.svg?logo=github\&label=Stars)
 * <a name="STANet"></a> **\[STANet]** Detection, Tracking, and Counting Meets Drones in Crowds: A Benchmark (**CVPR**) \[[paper](https://arxiv.org/abs/2105.02440)]\[[code](https://github.com/VisDrone/DroneCrowd) ⭐ 228 | 🐛 18 | 🌐 MATLAB | 📅 2024-07-25]![GitHub stars](http://img.shields.io/github/stars/VisDrone/DroneCrowd.svg?logo=github\&label=Stars)
 * <a name="CFOCNet"></a> **\[CFOCNet]** Class-agnostic Few-shot Object Counting (**WACV**) \[[paper](https://winstonhsu.info/wp-content/uploads/2020/11/yang21class-agnostic.pdf)]\[[code](https://github.com/SinicaGroup/Class-agnostic-Few-shot-Object-Counting) ⭐ 119 | 🐛 0 | 🌐 Python | 📅 2022-09-22]![GitHub stars](http://img.shields.io/github/stars/SinicaGroup/Class-agnostic-Few-shot-Object-Counting.svg?logo=github\&label=Stars)
 * <a name="SASNet"></a> **\[SASNet]** To Choose or to Fuse? Scale Selection for Crowd Counting (**AAAI**) \[[paper](https://ojs.aaai.org/index.php/AAAI/article/view/16360)]\[[code](https://github.com/TencentYoutuResearch/CrowdCounting-SASNet) ⭐ 91 | 🐛 16 | 🌐 Python | 📅 2021-03-29]![GitHub stars](http://img.shields.io/github/stars/TencentYoutuResearch/CrowdCounting-SASNet.svg?logo=github\&label=Stars)
@@ -939,4 +939,4 @@ Please refer to [this page](https://www.crowdbenchmark.com/nwpucrowd.html).
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
